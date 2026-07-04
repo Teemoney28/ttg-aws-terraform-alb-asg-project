@@ -1,11 +1,29 @@
-# Terraform files
+# Terraform
 .terraform/
 *.tfstate
-*.tfstate.backup
+*.tfstate.*
 crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Variable files
+terraform.tfvars
+*.auto.tfvars
+
+# Terraform plan files
+*.tfplan
 
 # Sensitive files
-terraform.tfvars
+*.pem
+*.key
 
 # OS files
 .DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
